@@ -16,8 +16,7 @@ Requirements:
 How to Run:
 
 1. Clone the repository:
-   git clone [https://github.com/spectral-phenix/flashcard-cli.git](https://github.com/spectral-phenix/flashcard-cli.git)
-   cd flashcard-cli
+   HTTPS, SSH or CLI
 2. Launch the main interface:
    python launch.py
 3. Use built-in commands to navigate, create flashcards, or start the quiz mode.
@@ -85,5 +84,6 @@ License:
 This project is released under the MIT License.
 
 ---
+
 
 
